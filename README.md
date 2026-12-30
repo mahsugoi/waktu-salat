@@ -6,12 +6,12 @@ hitung mundur, mode panggilan kalau belum salat, kutipan
 Al-Qur'an/hadis, dan daftar cek salat). Repo ini hanya berisi berkas
 update; kode sumbernya tidak dipublikasikan di sini.
 
-## Versi sekarang: 1.9 (versionCode 10)
+## Versi sekarang: 1.10 (versionCode 11)
 
-Desain v3: Beranda bersih, kutipan menonjol, popup bottom sheet, jadwal bar progres (pilihan A), statistik angka-dulu, Settings profesional. Label pendek Inggris (Now, Left 8h 2m, Home/Stats/Settings), konten panjang tetap Bahasa Indonesia. Font Plus Jakarta Sans + Inter.
+Logo baru N1 Ottoman (masjid di belakang lingkaran jam). Home lebih lega: paragraf lokasi dihapus, tanggal pill highlight English. Hero jadi jam progres: cincin dari jam mulai ke jam akhir, Left di tengah. Hari Mon-Sun, Stats 80% tidak nabrak, Settings ikon beda tiap fungsi, Sahur Alarm satu baris.
 
-- Ukuran APK: 686023 byte
-- SHA-256 APK: `0598b6108029520ea62ee2140382d3112087cf011593c61afe1d6fd1fab4e88e`
+- Ukuran APK: 839343 byte
+- SHA-256 APK: `16c6474fb95857f85d97facae0e205aa7d1a8d369ff62bd5a0c01500feb28203`
 
 ## Cara update dari dalam aplikasi
 
