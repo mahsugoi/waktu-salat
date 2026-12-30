@@ -6,12 +6,12 @@ hitung mundur, mode panggilan kalau belum salat, kutipan
 Al-Qur'an/hadis, dan daftar cek salat). Repo ini hanya berisi berkas
 update; kode sumbernya tidak dipublikasikan di sini.
 
-## Versi sekarang: 1.11 (versionCode 12)
+## Versi sekarang: 1.12 (versionCode 13)
 
-v4: hero muka jam asli berangka, busur di posisi jam sebenarnya; layar telepon jelas; Settings grid kategori ikon unik.
+Perbaikan jam hero: angka tidak nabrak lagi, hitung mundur pill di bawah dial, label duplikat di dalam jam dihapus.
 
-- Ukuran APK: 843439 byte
-- SHA-256 APK: `58862b2577b452559ca99a8e1fc6ddd2ab4a965e0e44748682eb2793c11efd82`
+- Ukuran APK: 839343 byte
+- SHA-256 APK: `a68bc070b13a1853c7e3c769403fda109cb607f30765b59d112c7869730d77f4`
 
 ## Cara update dari dalam aplikasi
 
