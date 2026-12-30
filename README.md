@@ -6,12 +6,12 @@ hitung mundur, mode panggilan kalau belum salat, kutipan
 Al-Qur'an/hadis, dan daftar cek salat). Repo ini hanya berisi berkas
 update; kode sumbernya tidak dipublikasikan di sini.
 
-## Versi sekarang: 1.5 (versionCode 6)
+## Versi sekarang: 1.6 (versionCode 7)
 
-Update sekarang lewat GitHub: link update sudah terisi bawaan, tinggal ketuk Cek update. Plus Mode Panggilan dari versi 1.4.
+Perbaikan hitung mundur notifikasi: sekarang tampil jam:menit:detik saja (mis. 8:38:15), judul salat kelihatan lagi, dan nama kota dipendekkan.
 
 - Ukuran APK: 95637 byte
-- SHA-256 APK: `7cc5f7465ea8a99f7d3bd305393ac944b55e313e86ce71601460ea608f70738c`
+- SHA-256 APK: `fec014b2d5d319a7bade044a5fa076cdbee364b49a84e5439d60bd538c87ea87`
 
 ## Cara update dari dalam aplikasi
 
