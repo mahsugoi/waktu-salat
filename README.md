@@ -6,12 +6,12 @@ hitung mundur, mode panggilan kalau belum salat, kutipan
 Al-Qur'an/hadis, dan daftar cek salat). Repo ini hanya berisi berkas
 update; kode sumbernya tidak dipublikasikan di sini.
 
-## Versi sekarang: 1.6 (versionCode 7)
+## Versi sekarang: 1.7 (versionCode 8)
 
-Perbaikan hitung mundur notifikasi: sekarang tampil jam:menit:detik saja (mis. 8:38:15), judul salat kelihatan lagi, dan nama kota dipendekkan.
+Mode Ramadhan & puasa sunnah 🌙 Kartu Ramadhan di beranda (hitung mundur ke Ramadhan, hari ke-X, imsak/buka, doa berbuka, checklist puasa/tarawih/witir), alarm sahur sebelum imsak, pengingat buka gabung notifikasi Maghrib, pengingat puasa Senin-Kamis & Ayyamul Bidh, penyesuaian tanggal Hijriah -2..+2 hari.
 
-- Ukuran APK: 95637 byte
-- SHA-256 APK: `fec014b2d5d319a7bade044a5fa076cdbee364b49a84e5439d60bd538c87ea87`
+- Ukuran APK: 107925 byte
+- SHA-256 APK: `5f4a62fd13096e376610ca975e8235cf56e202897143bc3d0f87d66c5cb63755`
 
 ## Cara update dari dalam aplikasi
 
