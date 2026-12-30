@@ -6,12 +6,12 @@ hitung mundur, mode panggilan kalau belum salat, kutipan
 Al-Qur'an/hadis, dan daftar cek salat). Repo ini hanya berisi berkas
 update; kode sumbernya tidak dipublikasikan di sini.
 
-## Versi sekarang: 1.7 (versionCode 8)
+## Versi sekarang: 1.8 (versionCode 9)
 
-Mode Ramadhan & puasa sunnah 🌙 Kartu Ramadhan di beranda (hitung mundur ke Ramadhan, hari ke-X, imsak/buka, doa berbuka, checklist puasa/tarawih/witir), alarm sahur sebelum imsak, pengingat buka gabung notifikasi Maghrib, pengingat puasa Senin-Kamis & Ayyamul Bidh, penyesuaian tanggal Hijriah -2..+2 hari.
+Desain baru Zamrud Malam + Langit Hidup: scene vektor digambar kode yang berubah per waktu salat (tanpa gambar AI, tanpa maskot), navigasi bawah, animasi klik & confetti, semua fitur tetap utuh.
 
-- Ukuran APK: 107925 byte
-- SHA-256 APK: `5f4a62fd13096e376610ca975e8235cf56e202897143bc3d0f87d66c5cb63755`
+- Ukuran APK: 120213 byte
+- SHA-256 APK: `75cbd2df01cbc8f9736a4c474ffb2c1040e390ad284940cf828c22815c74286a`
 
 ## Cara update dari dalam aplikasi
 
