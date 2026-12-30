@@ -6,12 +6,12 @@ hitung mundur, mode panggilan kalau belum salat, kutipan
 Al-Qur'an/hadis, dan daftar cek salat). Repo ini hanya berisi berkas
 update; kode sumbernya tidak dipublikasikan di sini.
 
-## Versi sekarang: 1.12 (versionCode 13)
+## Versi sekarang: 1.13 (versionCode 14)
 
-Perbaikan jam hero: angka tidak nabrak lagi, hitung mundur pill di bawah dial, label duplikat di dalam jam dihapus.
+Adzan berbunyi pas masuk waktu salat. Stop dari notifikasi, toggle + Test Adzan di Settings > Reminders. Rekaman Beautiful adhan oleh Adam-synagda, CC0.
 
-- Ukuran APK: 839343 byte
-- SHA-256 APK: `a68bc070b13a1853c7e3c769403fda109cb607f30765b59d112c7869730d77f4`
+- Ukuran APK: 1609524 byte
+- SHA-256 APK: `f1b78b9632ae171611d265d6b7180b56820a1303c87b0d25ab99bc9f3dd1b9e8`
 
 ## Cara update dari dalam aplikasi
 
