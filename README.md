@@ -6,12 +6,12 @@ hitung mundur, mode panggilan kalau belum salat, kutipan
 Al-Qur'an/hadis, dan daftar cek salat). Repo ini hanya berisi berkas
 update; kode sumbernya tidak dipublikasikan di sini.
 
-## Versi sekarang: 1.8 (versionCode 9)
+## Versi sekarang: 1.9 (versionCode 10)
 
-Desain baru Zamrud Malam + Langit Hidup: scene vektor digambar kode yang berubah per waktu salat (tanpa gambar AI, tanpa maskot), navigasi bawah, animasi klik & confetti, semua fitur tetap utuh.
+Desain v3: Beranda bersih, kutipan menonjol, popup bottom sheet, jadwal bar progres (pilihan A), statistik angka-dulu, Settings profesional. Label pendek Inggris (Now, Left 8h 2m, Home/Stats/Settings), konten panjang tetap Bahasa Indonesia. Font Plus Jakarta Sans + Inter.
 
-- Ukuran APK: 120213 byte
-- SHA-256 APK: `75cbd2df01cbc8f9736a4c474ffb2c1040e390ad284940cf828c22815c74286a`
+- Ukuran APK: 686023 byte
+- SHA-256 APK: `0598b6108029520ea62ee2140382d3112087cf011593c61afe1d6fd1fab4e88e`
 
 ## Cara update dari dalam aplikasi
 
