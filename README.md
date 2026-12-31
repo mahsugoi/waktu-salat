@@ -6,12 +6,12 @@ hitung mundur, mode panggilan kalau belum salat, kutipan
 Al-Qur'an/hadis, dan daftar cek salat). Repo ini hanya berisi berkas
 update; kode sumbernya tidak dipublikasikan di sini.
 
-## Versi sekarang: 1.13 (versionCode 14)
+## Versi sekarang: 1.14 (versionCode 15)
 
-Adzan berbunyi pas masuk waktu salat. Stop dari notifikasi, toggle + Test Adzan di Settings > Reminders. Rekaman Beautiful adhan oleh Adam-synagda, CC0.
+Qada tracker: sisa per salat, bayar satu-satu, riwayat 30 hari, pengingat 20.00 opsional. Kartu Location + Refresh, offset per salat -10..+10, toggle ihtiyat Kemenag.
 
-- Ukuran APK: 1609524 byte
-- SHA-256 APK: `f1b78b9632ae171611d265d6b7180b56820a1303c87b0d25ab99bc9f3dd1b9e8`
+- Ukuran APK: 1617716 byte
+- SHA-256 APK: `7f9c01f88f9d7472810a21898d6c48f3ccb47cc7db1b93292de913f8f1de4469`
 
 ## Cara update dari dalam aplikasi
 
